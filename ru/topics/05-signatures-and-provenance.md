@@ -8,6 +8,7 @@
 
 ## Серии
 
+- [late-solution-search-provenance-20261202](../reports/experiments/late-solution-search-provenance-20261202/INDEX.md)
 - [archive-attachments-20261102](../reports/experiments/archive-attachments-20261102/INDEX.md)
 - [archive-attachments-r2-20261102](../reports/experiments/archive-attachments-r2-20261102/INDEX.md)
 - [author-toolchain-audit-20261101](../reports/experiments/author-toolchain-audit-20261101/INDEX.md)

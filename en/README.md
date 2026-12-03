@@ -4,7 +4,7 @@
 
 An archive investigating the origins of Bitcoin Puzzle keys and possible ways to reduce the search required to solve them.
 
-**Documentation snapshot: 25 November 2026. Latest reports found: 14 November 2026.** The preparation date does not imply that a new search was run or blockchain statistics were updated that day.
+**Updated 3 December 2026.** The supplement covers selected studies from 1–3 December. The [address review](reports/status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md) reflects observations on 1 December.
 
 **No new private key, previously unknown bit, or practical reduction of an unsolved puzzle's search has been confirmed.** Results include negative exhaustive checks of finite models, historical reconstructions, conditional methods, and limits of the algorithms tested.
 

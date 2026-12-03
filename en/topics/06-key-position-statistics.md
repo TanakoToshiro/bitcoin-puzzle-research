@@ -8,6 +8,7 @@
 
 ## Series
 
+- [key-range-position-transaction-jackknife-20261202](../reports/experiments/key-range-position-transaction-jackknife-20261202/INDEX.md)
 - [key-range-position-20261111](../reports/experiments/key-range-position-20261111/INDEX.md)
 - [key-range-position-coordinate-signature-triplets-20261113](../reports/experiments/key-range-position-coordinate-signature-triplets-20261113/INDEX.md)
 - [key-range-position-direct-tests-20261111](../reports/experiments/key-range-position-direct-tests-20261111/INDEX.md)

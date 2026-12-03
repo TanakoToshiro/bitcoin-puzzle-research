@@ -6,6 +6,17 @@
 
 Список включает исторические планы, промежуточные результаты и последующие исправления. Текущие выводы — в краткой и подробной сводках.
 
+## 1–3 декабря 2026. Обновление архива
+
+- [Selected-25: повторная проверка XOR битов 0 и 66](../reports/experiments/order2-selected25-xor-extended-20261203/FINAL_REPORT.md)
+- [Общие чётности цели при изменении коэффициентов второго порядка](../reports/experiments/order2-common-invariants-20261202/FINAL_REPORT.md)
+- [Поле, сетка и информация о пропущенном состоянии](../reports/experiments/order2-field-grid-20261201/FINAL_REPORT.md)
+- [Положение ключей с учётом общих транзакций](../reports/experiments/key-range-position-transaction-jackknife-20261202/FINAL_REPORT.md)
+- [Поздние решения: свидетельства о поиске и смещение отбора](../reports/experiments/late-solution-search-provenance-20261202/FINAL_REPORT.md)
+- [MAP-02: вероятности десяти способов маскирования](../reports/experiments/puzzle-key-transform-probability-20261202/FINAL_REPORT.md)
+- [Исходная выплата 2015 года: порядок, комиссия и сдача](../reports/experiments/historical-transaction-output-order-20261202/FINAL_REPORT.md)
+- [Сверка адресов 77 нерешённых задач](../reports/status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md)
+
 ## experiments/archive-attachments-20261102
 
 - [experiments/archive-attachments-20261102/RESULTS.md](<../reports/experiments/archive-attachments-20261102/RESULTS.md>)

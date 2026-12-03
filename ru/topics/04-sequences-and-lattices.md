@@ -8,6 +8,9 @@
 
 ## Серии
 
+- [order2-selected25-xor-extended-20261203](../reports/experiments/order2-selected25-xor-extended-20261203/INDEX.md)
+- [order2-common-invariants-20261202](../reports/experiments/order2-common-invariants-20261202/INDEX.md)
+- [order2-field-grid-20261201](../reports/experiments/order2-field-grid-20261201/INDEX.md)
 - [order2-compact-joint-20261106](../reports/experiments/order2-compact-joint-20261106/INDEX.md)
 - [order2-identifiability-20261105](../reports/experiments/order2-identifiability-20261105/INDEX.md)
 - [order2-joint-shift-20261106](../reports/experiments/order2-joint-shift-20261106/INDEX.md)

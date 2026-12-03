@@ -6,6 +6,17 @@
 
 The list includes historical plans, interim results and subsequent corrections; current findings are summarized in brief and detailed summary.
 
+## 1–3 December 2026. Archive update
+
+- [Selected-25: rerunning the XOR check for bits 0 and 66](../reports/experiments/order2-selected25-xor-extended-20261203/FINAL_REPORT.md)
+- [Common target parities across second-order coefficients](../reports/experiments/order2-common-invariants-20261202/FINAL_REPORT.md)
+- [Field, observation grid and information about a missing state](../reports/experiments/order2-field-grid-20261201/FINAL_REPORT.md)
+- [Key positions with shared transactions taken into account](../reports/experiments/key-range-position-transaction-jackknife-20261202/FINAL_REPORT.md)
+- [Late solutions: evidence about searches and selection bias](../reports/experiments/late-solution-search-provenance-20261202/FINAL_REPORT.md)
+- [MAP-02: probabilities for ten masking methods](../reports/experiments/puzzle-key-transform-probability-20261202/FINAL_REPORT.md)
+- [The original 2015 payment: output order, fee and change](../reports/experiments/historical-transaction-output-order-20261202/FINAL_REPORT.md)
+- [Address review for 77 unsolved puzzles](../reports/status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md)
+
 ## experiments/archive-attachments-20261102
 
 - [experiments/archive-attachments-20261102/RESULTS.md](<../reports/experiments/archive-attachments-20261102/RESULTS.md>)

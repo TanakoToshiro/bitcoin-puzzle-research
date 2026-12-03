@@ -13,9 +13,9 @@ Research into the origins of Bitcoin Puzzle keys, historical generators, wallet 
 | **English** | [English archive](en/README.md) | [Research summary](en/docs/RESEARCH_SUMMARY.md) | [Latest results](en/docs/LATEST_RESULTS.md) |
 | **Русский** | [Русский архив](ru/README.md) | [Общий результат](ru/docs/RESEARCH_SUMMARY.md) | [Последние отчёты](ru/docs/LATEST_RESULTS.md) |
 
-**Snapshot: 25 November 2026. Latest reports: 14 November 2026.** No new private key, previously unknown bit, or practical search reduction has been confirmed.
+**Updated 3 December 2026.** The site includes selected reports from 1–3 December. No new private key, previously unknown bit, or practical search reduction has been confirmed.
 
-**Снимок: 25 ноября 2026. Последние отчёты: 14 ноября 2026.** Нового приватного ключа, неизвестного бита или практически применимого сокращения поиска пока не получено.
+**Обновлено 3 декабря 2026 года.** Добавлены сводки по выбранным отчётам 1–3 декабря. Нового приватного ключа, неизвестного бита или практически применимого сокращения поиска пока не получено.
 
 The two directories mirror the documentation structure. English historical reports are machine translations; overview pages were separately edited. Russian is the reference for discrepancies. [Translation details](en/docs/TRANSLATION.md).
 

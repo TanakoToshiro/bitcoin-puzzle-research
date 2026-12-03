@@ -8,6 +8,7 @@ Complete Puzzle private keys and hypothesized raw values are different objects. 
 
 ## Series
 
+- [puzzle-key-transform-probability-20261202](../reports/experiments/puzzle-key-transform-probability-20261202/INDEX.md)
 - [export-order-electrum-20261103](../reports/experiments/export-order-electrum-20261103/INDEX.md)
 - [high-points-xor-20261030](../reports/experiments/high-points-xor-20261030/INDEX.md)
 - [puzzle-key-transform-audit-20261102](../reports/experiments/puzzle-key-transform-audit-20261102/INDEX.md)

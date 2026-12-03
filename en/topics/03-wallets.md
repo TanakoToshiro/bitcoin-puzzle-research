@@ -8,6 +8,7 @@ Historical versions, derivation, import, and export. Conditional methods lack th
 
 ## Series
 
+- [historical-transaction-output-order-20261202](../reports/experiments/historical-transaction-output-order-20261202/INDEX.md)
 - [armory-classic-20261030](../reports/experiments/armory-classic-20261030/INDEX.md)
 - [armory-import-variants-20261105](../reports/experiments/armory-import-variants-20261105/INDEX.md)
 - [bitcoinj-wallet416-completion-20261105](../reports/experiments/bitcoinj-wallet416-completion-20261105/INDEX.md)

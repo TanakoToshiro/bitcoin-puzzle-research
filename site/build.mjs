@@ -63,7 +63,7 @@ for(const lang of ['ru','en']){
   await write(path.join(out,'content',lang,rel+'.json'),JSON.stringify({...info,html,toc}));
  }
  const topicInfo=topics.map(([id,ru,en,rd,ed,icon])=>({id,title:lang==='ru'?ru:en,description:lang==='ru'?rd:ed,icon,series:[...seriesTopic].filter(([,v])=>v===id).length}));
- await write(path.join(out,`catalog-${lang}.json`),JSON.stringify({documents:catalog,topics:topicInfo,seriesCount:seriesTopic.size,snapshot:'2026-11-25',latest:'2026-11-14'}));
+ await write(path.join(out,`catalog-${lang}.json`),JSON.stringify({documents:catalog,topics:topicInfo,seriesCount:seriesTopic.size,snapshot:'2026-12-03',latest:'2026-12-03'}));
  await write(path.join(out,`search-${lang}.json`),JSON.stringify(search));
  counts[lang]=catalog.length;
 }

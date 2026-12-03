@@ -4,7 +4,24 @@
 
 [Home](../README.md) · [Detailed overview](../reports/README.md)
 
-The archive was prepared on 25 November 2026. The latest final reports found in the source research directory are dated 14 November. Four RNG64 series were added after the 13 November overview.
+The snapshot was updated on 3 December 2026. The eight editorial summaries below cover selected saved reports from 1–3 December. The November section records the earlier snapshot.
+
+## 1–3 December 2026. Archive update
+
+| Report | Finding |
+|---|---|
+| [Selected-25: rerunning the XOR check for bits 0 and 66](../reports/experiments/order2-selected25-xor-extended-20261203/FINAL_REPORT.md) | At 600 s and 8 GiB, the finite-field Z3 run timed out and the bit-vector run returned an allocation failure. A violation and a universal parity both remain unproved. |
+| [Common target parities across second-order coefficients](../reports/experiments/order2-common-invariants-20261202/FINAL_REPORT.md) | The 69 independent constraints survive in an exact union defined by a five-full-state requirement. The mask-only family remains open. |
+| [Field, observation grid and information about a missing state](../reports/experiments/order2-field-grid-20261201/FINAL_REPORT.md) | For p=17 the ranking of distances 32 and 48 changes when the transition class is revealed. Seven coverage cases depend on the observation pattern. Some pairs share an entire trajectory. |
+| [Key positions with shared transactions taken into account](../reports/experiments/key-range-position-transaction-jackknife-20261202/FINAL_REPORT.md) | The archived deviation keeps its sign when any one of the five groups is removed. Synthetic calibration shows low power at 60% mean accuracy. |
+| [Late solutions: evidence about searches and selection bias](../reports/experiments/late-solution-search-provenance-20261202/FINAL_REPORT.md) | Dated range-bound evidence was found for #110 and #115, with different evidentiary strength. Actual coverage and historical selection bias are unmeasured. |
+| [MAP-02: probabilities for ten masking methods](../reports/experiments/puzzle-key-transform-probability-20261202/FINAL_REPORT.md) | Eight maps have identical distributions, T08 is nearly indistinguishable, and the necessary event for T09 with a uniform source has probability at most \(2^{-187}\). |
+| [The original 2015 payment: output order, fee and change](../reports/experiments/historical-transaction-output-order-20261202/FINAL_REPORT.md) | Several historical constructors preserve order. Default Core 0.9.3 reproduced the fee and lack of change in one test scenario. |
+| [Address review for 77 unsolved puzzles](../reports/status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md) | No new spends or public points were found. Two incoming transfers were recorded. |
+
+[Contents and provenance of the December update](SNAPSHOT.md).
+
+The 25 November snapshot included reports through 14 November, including four RNG64 series added after the 13 November overview.
 
 ## 13–14 November: RNG64 variable elimination
 

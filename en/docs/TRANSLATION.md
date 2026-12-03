@@ -4,6 +4,8 @@
 
 [Home](../README.md) · [Russian edition](../../ru/README.md)
 
+The 1–3 December summaries were prepared in both languages and marked `assistant-edited` in the manifest. The Russian text is the reference for resolving discrepancies.
+
 Prepared on 25 November 2026. This edition includes an English counterpart for every Markdown document in the Russian snapshot, including historical reports and journals. It is not just an English landing page linking to Russian reports.
 
 ## Translation method
