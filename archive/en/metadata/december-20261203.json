@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-03",
+  "base_snapshot": "2026-11-25",
+  "scope": "Editorial summaries of selected saved research reports and the dated address review. No computational reruns during publication.",
+  "source_directory": "puzzle71-hypotheses",
+  "reports": {
+    "reports/experiments/order2-selected25-xor-extended-20261203/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/order2-selected25-xor-extended-20261203/FINAL_REPORT.md",
+          "sha256": "e826150e078227ebf6616f2e6ef3c16b70271cf5dfb725d1008dcf69813b32df"
+        },
+        {
+          "path": "experiments/order2-selected25-xor-20261202/FINAL_REPORT.md",
+          "sha256": "5f122d333e0280cfa7adf183e2b4bc31870da59547e5cca32c82a253752533b5"
+        }
+      ],
+      "export_sha256": {
+        "ru": "b2bb9ca395eb886db176a9b07c78b4838584eedec3da4753efe878e249c85136",
+        "en": "5e548a25a5ccf1f4be5b5ffa6c414bf3b39d00702233f2ed8252e483e66cb979"
+      }
+    },
+    "reports/experiments/order2-common-invariants-20261202/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/order2-common-invariants-20261202/FINAL_REPORT.md",
+          "sha256": "875e1b0d116b7bcf0681d1314ea76071eb0e972a06dc9da8b7cd3d17ed6c11eb"
+        },
+        {
+          "path": "experiments/order2-target-invariants-20261201/FINAL_REPORT.md",
+          "sha256": "573cd7dd8b165460d5b30d29a7a70b4136911697063ee9805bbc9375bf2116b4"
+        },
+        {
+          "path": "experiments/order2-intermediate-xor-20261201/FINAL_REPORT.md",
+          "sha256": "97b2aec50c8673fafbf9650ecc0233fcb0e98a7eba9300aef971674163842b89"
+        }
+      ],
+      "export_sha256": {
+        "ru": "0f4d3700dbce0398715b4db7ae5dfd3b42107929b223bbe2523b58a802e3a80a",
+        "en": "654da4b24c192caa7a942deef1b632daa14221a3ce564a999e798a124fc773b5"
+      }
+    },
+    "reports/experiments/order2-field-grid-20261201/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/order2-field-grid-20261201/FINAL_REPORT.md",
+          "sha256": "1d9610184a97883d174afe743d162f7f43edea923e671285286952fc3745839a"
+        },
+        {
+          "path": "experiments/order2-class-mixing-20261201/FINAL_REPORT.md",
+          "sha256": "375b9538127795cb73562dc9173cba344c7e8942ec907836c1b81ce6a084a634"
+        },
+        {
+          "path": "experiments/order2-class-exclusion-20261201/FINAL_REPORT.md",
+          "sha256": "2a238901fe9a31bdc508681654c264527c3896671f7263cafafd40f7a2ef8807"
+        },
+        {
+          "path": "experiments/order2-joint-exclusion-3-16-20261201/FINAL_REPORT.md",
+          "sha256": "4eda9b8413c00d1fb4b5ecf44536f0b0694f2799f0e7b6edc175ea7535745822"
+        },
+        {
+          "path": "experiments/order2-elimination-redistribution-20261202/FINAL_REPORT.md",
+          "sha256": "df2dc1a30f1f8da73a75f76cab0c80554bdd5c73f29aef4b153d94b3c5e62d0a"
+        },
+        {
+          "path": "experiments/order2-zero-cover-grid-role-20261202/FINAL_REPORT.md",
+          "sha256": "f882a916dc3308786ed34bad48dda5d6511d5baf702c9c981b069e635dd27085"
+        }
+      ],
+      "export_sha256": {
+        "ru": "e929ab7798de8db378a865c16f44fe075c8d17d73742b88fa935e5c69d1e5e35",
+        "en": "8f26ca07982b67341ed96d0b153ceae548a3e8c9c8e3b851677e1e0abc32098a"
+      }
+    },
+    "reports/experiments/key-range-position-transaction-jackknife-20261202/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/key-range-position-transaction-jackknife-20261202/FINAL_REPORT.md",
+          "sha256": "d76757ae20c9803184cd68a6446bb93e99252dd78a90bc526ec53d2761248efa"
+        },
+        {
+          "path": "experiments/key-range-position-transaction-controls-20261201/FINAL_REPORT.md",
+          "sha256": "569bfa176534f90ad21549c65736bf5c8feb9e29bfdd173313ac38e0b3d1754a"
+        }
+      ],
+      "export_sha256": {
+        "ru": "7e0593dc4d8965b9d4fd5828c633cbb51e64fe1f94e082355c4843365f2f4312",
+        "en": "a8fe656cc0f8d9a1208e8adcb04c8939c0fa990c82fb84b72781a79c153a74e1"
+      }
+    },
+    "reports/experiments/late-solution-search-provenance-20261202/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/late-solution-search-provenance-20261202/FINAL_REPORT.md",
+          "sha256": "7817169a8deb3b1ae1304d7a8dc585133990184ee2693e104cea206928bf2fa7"
+        },
+        {
+          "path": "experiments/solution-selection-bias-20261201/FINAL_REPORT.md",
+          "sha256": "3c6c255f7d66a41daabfffbeb3027333a75175c4b14cfd5bddc1042abf1e2788"
+        }
+      ],
+      "export_sha256": {
+        "ru": "088b6d88670dd5e9126fb35a9aec8f9140085a33ccdc892ea1bbae5a61105135",
+        "en": "fa209f4b55d55e62d06744adcdcdeb09c8223afe9e85e9cc4d42c3cee05a8a1a"
+      }
+    },
+    "reports/experiments/puzzle-key-transform-probability-20261202/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/puzzle-key-transform-probability-20261202/FINAL_REPORT.md",
+          "sha256": "a76b93624effa811e463ae3bb1c5ddf830dccabf0e3f116d3968b56352312b86"
+        }
+      ],
+      "export_sha256": {
+        "ru": "35ec19bd2b82bc1a1d1fcc70159fa18ec54e6bc1686894e65184cd5a68c4f232",
+        "en": "80dd166e1f8f86582cb94d6e23e2fc46a14928e168a412e49bcb1ae5c47930a3"
+      }
+    },
+    "reports/experiments/historical-transaction-output-order-20261202/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "experiments/historical-transaction-output-order-20261202/FINAL_REPORT.md",
+          "sha256": "d918e6809e9d0a7842adb0fc73fd8fa11ddcb4e3ee265be73cd86140552cf8ed"
+        },
+        {
+          "path": "experiments/core093-default-fee-change-20261202/FINAL_REPORT.md",
+          "sha256": "378d1d05d82279788e87b566676396e50df7d8420291779a31f5e81c26f38518"
+        }
+      ],
+      "export_sha256": {
+        "ru": "75ae855dfa9aeff68a46a1edd5b62fdb275eba9729efb1fc76ea8333ccecce44",
+        "en": "ce039cc7cc71e6bcd5769bcd59094191d9caba2ca7ac915a731a9a473f50827a"
+      }
+    },
+    "reports/status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md": {
+      "sources": [
+        {
+          "path": "status-reviews/puzzle-address-refresh-20261201/FINAL_REPORT.md",
+          "sha256": "6922ebd73dfebe1b84004ca2fed62350bc5ed7b10d46a18e8c10677e771c6f8c"
+        },
+        {
+          "path": "experiments/key-range-position-transaction-controls-20261201/FINAL_REPORT.md",
+          "sha256": "569bfa176534f90ad21549c65736bf5c8feb9e29bfdd173313ac38e0b3d1754a"
+        }
+      ],
+      "export_sha256": {
+        "ru": "e7142da85a51cc4f5330058eaac7e370fc8986c155c5e0100eade5d9212bb3b9",
+        "en": "a73ef15ab56d7d6b5f56a9ec7e0c01e0a5d7b20d21d78af1b171c0e242c15cf2"
+      }
+    }
+  },
+  "validation": {
+    "matching_markdown_paths": 25,
+    "checked_local_link_occurrences_in_updated_markdown": {
+      "ru": 943,
+      "en": 946
+    },
+    "scope": "Path existence and file integrity. Source hashes are for provenance and do not establish scientific validity."
+  }
+}
